@@ -132,9 +132,9 @@ nest g service clients --no-spec
 
 #### 3. Écriture des fichiers
 
-* **Interface :** Définition de la structure du client. 📄 [`client.interface.ts`](https://www.google.com/search?q=/perso/client-backend/src/clients/interfaces/client.interface.ts)
-* **Service :** Gestion d'un tableau local simulant la BDD et implémentation des méthodes CRUD avec auto-incrémentation des IDs. 📄 [`app.service.ts`](https://www.google.com/search?q=/perso/client-backend/src/app.service.ts)
-* **Contrôleur :** Exposition des routes REST et mapping des verbes HTTP. 📄 [`app.controller.ts`](https://www.google.com/search?q=/perso/client-backend/src/app.controller.ts)
+* **Interface :** Définition de la structure du client. 📄 [`client.interface.ts`](perso/Training/client-backend/src/clients/interfaces/client.interface.ts)
+* **Service :** Gestion d'un tableau local simulant la BDD et implémentation des méthodes CRUD avec auto-incrémentation des IDs. 📄 [`app.service.ts`](perso/Training/client-backend/src/app.service.ts)
+* **Contrôleur :** Exposition des routes REST et mapping des verbes HTTP. 📄 [`app.controller.ts`](perso/Training/client-backend/src/app.controller.ts)
 
 #### 4. Validation des routes (Postman)
 
@@ -164,8 +164,8 @@ cd client-management
 
 #### 2. Écriture des fichiers
 
-* **Modèle :** Création de l'interface du client côté Front. 📄 [`clients.models.ts`](https://www.google.com/search?q=/perso/client-management/src/app/models/clients.models.ts)
-* **Template :** Structure HTML pour l'affichage dynamique de la liste. 📄 [`app.component.html`](https://www.google.com/search?q=/perso/client-management/src/app/app.component.html)
+* **Modèle :** Création de l'interface du client côté Front. 📄 [`clients.models.ts`](perso/Training/client-management/src/app/models/clients.models.ts)
+* **Template :** Structure HTML pour l'affichage dynamique de la liste. 📄 [`app.component.html`](perso/Training/client-management/src/app/app.component.html)
 
 ---
 
@@ -247,7 +247,7 @@ Satel ont donc repris ce template puis l'onn modifiés pour ajouter tout ce qui 
 
 ### Travail du jour
 
-Ajout du style pour le projet perso : [Voir fichier](/perso/client-management/src/app/app.component.css)
+Ajout du style pour le projet perso : [Voir fichier](perso/Training/client-management/src/app/app.component.css)
 
 Difficultées pour la suppression
 -> Comme les requêtes sont asynchrones, je ne rechargeais pas la page lors d'une suppression par exemple.
@@ -365,4 +365,3 @@ Comment concevoir et intégrer un module web centralisé au sein de l'applicatio
 En effet, la réalisation de ce projet présentait un défi de taille : l'architecture de Satel Platform repose sur les frameworks Angular (pour la partie front-end) et NestJS (pour la partie back-end), deux technologies modernes qui m'étaient seulement connues par leur nom à mon arrivée. Ma première semaine de stage a donc été intégralement consacrée à une phase intensive de recherche, de prise en main et de manipulation de ces outils afin de monter en compétences et d'acquérir l'autonomie nécessaire au développement.
 
 L'objectif final et le livrable attendu à l'issue de ces huit semaines de stage consistent à livrer un module complet, autonome et parfaitement fonctionnel en environnement local. Ce module doit être techniquement mûr pour être importé et déployé à terme sur la plateforme de production de Satel. De plus, afin de décorréler le développement des données sensibles de l'entreprise, l'architecture du module a été pensée sans lien direct avec la base de données de production. Cette approche offre le double avantage de sécuriser l'application logicielle tout en me permettant de conserver l'intégralité du code source développé afin de valoriser pleinement ce travail technique lors de mes futures démarches universitaires et professionnelles.
-
